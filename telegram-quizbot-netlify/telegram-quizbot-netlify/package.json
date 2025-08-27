@@ -1,0 +1,21 @@
+{
+  "name": "telegram-quizbot-netlify",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "netlify dev",
+    "build:db": "ts-node src/tools/build-db-from-pdfs.ts"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "esbuild": "^0.21.5",
+    "netlify-cli": "^17.25.4",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.4",
+    "pdf-parse": "^1.1.1"
+  }
+}

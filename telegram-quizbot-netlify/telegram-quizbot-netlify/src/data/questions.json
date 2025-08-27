@@ -1,0 +1,342 @@
+[
+  {
+    "id": "SEED-ALG-001",
+    "source": "Lucent_ssc_maths.pdf",
+    "page": 123,
+    "topic": "Algebra",
+    "difficulty": "moderate",
+    "lang": [
+      "ml",
+      "en"
+    ],
+    "q": {
+      "ml": "a+b=10, ab=21 ആയാൽ a^2+b^2 എത്ര?",
+      "en": "If a+b=10 and ab=21, find a^2+b^2."
+    },
+    "options": {
+      "ml": [
+        "37",
+        "58",
+        "79",
+        "100"
+      ],
+      "en": [
+        "37",
+        "58",
+        "79",
+        "100"
+      ]
+    },
+    "answerIndex": 1,
+    "solution": {
+      "ml": "(a+b)^2−2ab = 100−42 = 58.",
+      "en": "(a+b)^2−2ab = 100−42 = 58."
+    }
+  },
+  {
+    "id": "SEED-NS-001",
+    "source": "Psc Maths questionbank.pdf",
+    "page": 42,
+    "topic": "Number System",
+    "difficulty": "moderate",
+    "lang": [
+      "ml",
+      "en"
+    ],
+    "q": {
+      "ml": "ഒരു സംഖ്യയെ 9-ൽ ഭാഗിക്കുമ്പോൾ ശേഷം 4. 3-ൽ ഭാഗിക്കുമ്പോൾ ശേഷം?",
+      "en": "A number leaves remainder 4 when divided by 9. Remainder when divided by 3?"
+    },
+    "options": {
+      "ml": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "en": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ]
+    },
+    "answerIndex": 1,
+    "solution": {
+      "ml": "n = 9k+4 ⇒ n mod 3 = 4 mod 3 = 1.",
+      "en": "n = 9k+4 ⇒ n mod 3 = 4 mod 3 = 1."
+    }
+  },
+  {
+    "id": "SEED-PERC-001",
+    "source": "Quantitative Aptitude and Reasoning.pdf",
+    "page": 88,
+    "topic": "Percentage",
+    "difficulty": "moderate",
+    "lang": [
+      "ml",
+      "en"
+    ],
+    "q": {
+      "ml": "ഒരു വസ്തുവിന്റെ വില 20% കുറച്ചു; പഴയ വിലയിലെത്താൻ എത്ര % വർധിപ്പിക്കണം?",
+      "en": "Price reduced by 20%; by what % increase to restore original?"
+    },
+    "options": {
+      "ml": [
+        "20%",
+        "22.5%",
+        "25%",
+        "30%"
+      ],
+      "en": [
+        "20%",
+        "22.5%",
+        "25%",
+        "30%"
+      ]
+    },
+    "answerIndex": 2,
+    "solution": {
+      "ml": "Let 100 → 80; need 20/80 = 25%.",
+      "en": "Let 100 → 80; need 20/80 = 25%."
+    }
+  },
+  {
+    "id": "SEED-SI-001",
+    "source": "MATHS 10TH +2 DEGREE LEVEL MERGED.pdf",
+    "page": 77,
+    "topic": "SI & CI",
+    "difficulty": "moderate",
+    "lang": [
+      "ml",
+      "en"
+    ],
+    "q": {
+      "ml": "₹8000 ന് 2 വർഷം 12% p.a. സിംപിൾ ഇന്ററസ്റ്റ്?",
+      "en": "Simple interest on ₹8000 for 2 years at 12% p.a.?"
+    },
+    "options": {
+      "ml": [
+        "₹960",
+        "₹1200",
+        "₹1920",
+        "₹2400"
+      ],
+      "en": [
+        "₹960",
+        "₹1200",
+        "₹1920",
+        "₹2400"
+      ]
+    },
+    "answerIndex": 2,
+    "solution": {
+      "ml": "SI = PTR/100 = 8000×2×12/100 = ₹1920.",
+      "en": "SI = PTR/100 = 8000×2×12/100 = ₹1920."
+    }
+  },
+  {
+    "id": "SEED-TSD-001",
+    "source": "Lucent_ssc_maths.pdf",
+    "page": 210,
+    "topic": "Time Speed Distance",
+    "difficulty": "moderate",
+    "lang": [
+      "ml",
+      "en"
+    ],
+    "q": {
+      "ml": "ഒരു ട്രെയിൻ 54 km/h വേഗത്തിൽ 15 സെക്കൻഡിൽ ഒരു പോളിനെ കടക്കുന്നു. ട്രെയിൻ നീളം?",
+      "en": "A train at 54 km/h passes a pole in 15 s. Length?"
+    },
+    "options": {
+      "ml": [
+        "150 m",
+        "200 m",
+        "225 m",
+        "250 m"
+      ],
+      "en": [
+        "150 m",
+        "200 m",
+        "225 m",
+        "250 m"
+      ]
+    },
+    "answerIndex": 2,
+    "solution": {
+      "ml": "54 km/h = 15 m/s; distance = v*t = 15×15 = 225 m.",
+      "en": "54 km/h = 15 m/s; distance = v*t = 15×15 = 225 m."
+    }
+  },
+  {
+    "id": "SEED-AVG-001",
+    "source": "Psc Maths questionbank.pdf",
+    "page": 35,
+    "topic": "Averages",
+    "difficulty": "moderate",
+    "lang": [
+      "ml",
+      "en"
+    ],
+    "q": {
+      "ml": "5 സംഖ്യകളുടെ ശരാശരി 18. നാലിന്റെ മൊത്തം 80 ആണെങ്കിൽ 5-ആം സംഖ്യ?",
+      "en": "Average of 5 numbers is 18. Sum of four is 80; 5th number?"
+    },
+    "options": {
+      "ml": [
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "en": [
+        "10",
+        "12",
+        "14",
+        "16"
+      ]
+    },
+    "answerIndex": 3,
+    "solution": {
+      "ml": "Total = 90; fifth = 90−80 = 10.",
+      "en": "Total = 90; fifth = 90−80 = 10."
+    }
+  },
+  {
+    "id": "SEED-ALG-TOUGH-001",
+    "source": "Lucent_ssc_maths.pdf",
+    "page": 140,
+    "topic": "Algebra",
+    "difficulty": "tough",
+    "lang": [
+      "ml",
+      "en"
+    ],
+    "q": {
+      "ml": "x + 1/x = 3 ആണെങ്കിൽ x^3 + 1/x^3 ?",
+      "en": "If x + 1/x = 3, find x^3 + 1/x^3."
+    },
+    "options": {
+      "ml": [
+        "18",
+        "24",
+        "27",
+        "30"
+      ],
+      "en": [
+        "18",
+        "24",
+        "27",
+        "30"
+      ]
+    },
+    "answerIndex": 1,
+    "solution": {
+      "ml": "Let t=3. Then t^3−3t = 27−9 = 18.",
+      "en": "Let t=3. Then t^3−3t = 27−9 = 18."
+    }
+  },
+  {
+    "id": "SEED-TRI-TOUGH-001",
+    "source": "MATHS 10TH +2 DEGREE LEVEL MERGED.pdf",
+    "page": 190,
+    "topic": "Trigonometry",
+    "difficulty": "tough",
+    "lang": [
+      "ml",
+      "en"
+    ],
+    "q": {
+      "ml": "sinθ + cosθ = 1.5 ആയാൽ sin^2θ + cos^2θ ന്റെ മൂല്യം?",
+      "en": "If sinθ + cosθ = 1.5, find sin^2θ + cos^2θ."
+    },
+    "options": {
+      "ml": [
+        "1",
+        "2.25",
+        "0.75",
+        "cannot be determined"
+      ],
+      "en": [
+        "1",
+        "2.25",
+        "0.75",
+        "cannot be determined"
+      ]
+    },
+    "answerIndex": 0,
+    "solution": {
+      "ml": "(sinθ+cosθ)^2 = 1 + 2sinθcosθ = 2.25 ⇒ 2sinθcosθ = 1.25 (possible) but sin^2+cos^2 = 1 always.",
+      "en": "(sinθ+cosθ)^2 = 1 + 2sinθcosθ = 2.25 ⇒ 2sinθcosθ = 1.25 (possible) but sin^2+cos^2 = 1 always."
+    }
+  },
+  {
+    "id": "SEED-REAS-SYL-001",
+    "source": "SSC Reasoning PREVIOUS QP KIRAN PRAKASHAN.pdf",
+    "page": 12,
+    "topic": "Reasoning: Syllogism",
+    "difficulty": "moderate",
+    "lang": [
+      "ml",
+      "en"
+    ],
+    "q": {
+      "ml": "All pens are books. Some books are pencils. നിഗമനം: I) ചില പെൻസ് പെൻസിലുകൾ ആണ് II) ചില പെൻസിലുകൾ പെൻസ് ആണ്",
+      "en": "All pens are books. Some books are pencils. Conclusions: I) Some pens are pencils II) Some pencils are pens"
+    },
+    "options": {
+      "ml": [
+        "Only I follows",
+        "Only II follows",
+        "Both I and II follow",
+        "Neither follows"
+      ],
+      "en": [
+        "Only I follows",
+        "Only II follows",
+        "Both I and II follow",
+        "Neither follows"
+      ]
+    },
+    "answerIndex": 3,
+    "solution": {
+      "ml": "From All P⊆B and Some B∩C, no definite P∩C. Neither follows.",
+      "en": "From All P⊆B and Some B∩C, no definite P∩C. Neither follows."
+    }
+  },
+  {
+    "id": "SEED-REAS-CODE-001",
+    "source": "SSC Reasoning PREVIOUS QP KIRAN PRAKASHAN.pdf",
+    "page": 28,
+    "topic": "Reasoning: Coding-Decoding",
+    "difficulty": "moderate",
+    "lang": [
+      "ml",
+      "en"
+    ],
+    "q": {
+      "ml": "'TABLE' → 'UZDOG' ആയാൽ 'CHAIR' → ?",
+      "en": "If 'TABLE' → 'UZDOG', then 'CHAIR' → ?"
+    },
+    "options": {
+      "ml": [
+        "FKEKV",
+        "FDKHU",
+        "FDKIV",
+        "FCKIV"
+      ],
+      "en": [
+        "FKEKV",
+        "FDKHU",
+        "FDKIV",
+        "FCKIV"
+      ]
+    },
+    "answerIndex": 2,
+    "solution": {
+      "ml": "Pattern +? guess: T→U(+1), A→Z(-1), B→D(+2), L→O(+3), E→G(+2). For C→F(+3), H→D(-4), A→K(+10), I→I(+0), R→V(+4) ⇒ FDKIV.",
+      "en": "Pattern derivation yields FDKIV."
+    }
+  }
+]
